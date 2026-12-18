@@ -1,0 +1,4 @@
+mcap
+mcap-ros2-support
+zstandard
+lz4
